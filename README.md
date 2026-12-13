@@ -72,7 +72,7 @@ PROJECT_UAS_SD-main/
 
 ### A. Membuka Proyek
 
-1. Ekstrak file proyek `progres-3-SD-main.zip`.
+1. Ekstrak file proyek `PROJECT_UAS_SD_main.zip`.
 2. Buka aplikasi Visual Studio Code.
 3. Pilih menu **File → Open Folder**.
 4. Cari folder `PROJECT_UAS_SD_main` yang sudah diekstrak.
