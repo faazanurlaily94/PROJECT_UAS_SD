@@ -39,7 +39,7 @@ Program menggunakan modul bawaan Python dan tidak memerlukan instalasi library e
 ## 4. Struktur Folder Proyek
 
 ```text
-progres-3-SD-main/
+PROJECT_UAS_SD-main/
 │
 ├── DATA/
 │   └── data_simulasi.py
@@ -75,7 +75,7 @@ progres-3-SD-main/
 1. Ekstrak file proyek `progres-3-SD-main.zip`.
 2. Buka aplikasi Visual Studio Code.
 3. Pilih menu **File → Open Folder**.
-4. Cari folder `PROJECT-UAS-SD` yang sudah diekstrak.
+4. Cari folder `PROJECT_UAS_SD_main` yang sudah diekstrak.
 5. Klik **Select Folder**.
 6. Pastikan folder proyek berhasil terbuka dan file `main.py` terlihat pada bagian Explorer.
 
