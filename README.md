@@ -84,7 +84,7 @@ PROJECT_UAS_SD-main/
 1. Pada bagian menu atas Visual Studio Code, pilih **Terminal**.
 2. Klik **New Terminal**.
 3. Terminal akan muncul pada bagian bawah VS Code.
-4. Pastikan lokasi terminal berada di dalam folder `progres-3-SD-main`.
+4. Pastikan lokasi terminal berada di dalam folder `PROJECT_UAS_SD_main`.
 
 ### C. Memeriksa Python
 
